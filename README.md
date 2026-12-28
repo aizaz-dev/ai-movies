@@ -1,30 +1,51 @@
-# React + TypeScript + Vite
+# Multi-language Company Website (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A multi-page company website built with React, TypeScript and Vite. The site is written in German and set up for translation with i18next, with pages for the product, case studies, blog, news and job openings.
 
-Currently, two official plugins are available:
+**Live demo:** [ai-movies.vercel.app](https://ai-movies.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+- Home, product, about us, FAQ and contact pages
+- Case studies, blog and news sections
+- Careers page with individual job description pages
+- Translations loaded on demand with i18next
+- Client-side routing with React Router
+- Animated sections and carousels
+- Responsive layout built with Tailwind CSS
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## Tech stack
 
-- Configure the top-level `parserOptions` property like this:
+| Area | Tools |
+| --- | --- |
+| Framework | React 18, TypeScript, Vite |
+| Routing | React Router |
+| UI | Tailwind CSS, NextUI, Headless UI, Heroicons |
+| Motion | Framer Motion, React Slick |
+| Translation | i18next, react-i18next, i18next-http-backend |
+| Hosting | Vercel |
 
-```js
-export default {
-  // other rules...
-  parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-  },
-}
+## Project structure
+
+```
+src/
+├── pages/          # startseite (home), produkt, case-studies, blog, news, jobs, about-us, faq, contact
+├── components/     # header, footer, sliders, page sections
+├── i18n.ts         # translation setup
+└── App.tsx         # routes
 ```
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+## Getting started
+
+```bash
+git clone https://github.com/aizaz-dev/ai-movies.git
+cd ai-movies
+npm install
+npm run dev
+```
+
+Build for production with `npm run build`.
+
+## Author
+
+Built by [Azaz Khan](https://github.com/aizaz-dev) at [Athena Sols](https://athenasols.com).
